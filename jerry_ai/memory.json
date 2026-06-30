@@ -1,0 +1,38 @@
+{
+  "assistant_name": "JERRY AI",
+  "user_name": "Areeb",
+  "creator": "Senior Developer Areeb",
+  "interactions": [
+    {
+      "command": "show system status",
+      "result": "CPU Usage: 62.0%\nMemory Usage: 93.5% (7559 MB used of 8085 MB)\nDisk Usage: 77.6% (75 GB used of 96 GB)\nSystem Health: Warning: high usage"
+    },
+    {
+      "command": "show detailed system info",
+      "result": "OS: Windows-11-10.0.22621-SP0\nCPU Cores: 4 (Frequency: 2511.00 MHz)\nCPU Usage: 98.9%\nMemory: 93.9% (7 GB / 7 GB)\nDisk: 77.6% (75 GB / 96 GB)\nNetwork: Sent 0 GB, Received 1 GB"
+    },
+    {
+      "command": "show system status",
+      "result": "CPU Usage: 98.1%\nMemory Usage: 89.7% (7252 MB used of 8085 MB)\nDisk Usage: 79.2% (76 GB used of 96 GB)\nSystem Health: Critical: immediate attention needed"
+    },
+    {
+      "command": "show detailed system info",
+      "result": "OS: Windows-11-10.0.22621-SP0\nCPU Cores: 4 (Frequency: 2511.00 MHz)\nCPU Usage: 99.2%\nMemory: 90.0% (7 GB / 7 GB)\nDisk: 79.2% (76 GB / 96 GB)\nNetwork: Sent 0 GB, Received 1 GB"
+    },
+    {
+      "command": "create folder TestFolder",
+      "result": "Created folder at C:\\Users\\Areeb\\Desktop\\testfolder."
+    },
+    {
+      "command": "rename file jerry_ai\\memory.py to memory_backup.py",
+      "result": "CPU Usage: 84.0%\nMemory Usage: 89.9% (7271 MB used of 8085 MB)\nDisk Usage: 79.2% (76 GB used of 96 GB)\nSystem Health: Good"
+    }
+  ],
+  "delegation": {
+    "whatsapp": "WhatsApp Agent"
+  },
+  "whatsapp_history": {},
+  "purpose": "My purpose is to assist users, automate tasks and simplify work.",
+  "preferences": {},
+  "whatsapp_notifications": []
+}

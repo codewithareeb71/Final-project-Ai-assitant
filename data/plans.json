@@ -1,0 +1,43 @@
+{
+  "starter": {
+    "name": "Starter",
+    "description": "Suitable for casual users.",
+    "price_monthly": 9.99,
+    "price_yearly": 79.99,
+    "features": [
+      "Basic chat",
+      "1,000 messages/month",
+      "Standard voice",
+      "Email support"
+    ]
+  },
+  "pro": {
+    "name": "Pro",
+    "description": "Suitable for professionals.",
+    "price_monthly": 19.99,
+    "price_yearly": 179.99,
+    "features": [
+      "Unlimited chat",
+      "Advanced voice",
+      "Code assistance",
+      "File analysis",
+      "Priority support",
+      "All AI features"
+    ]
+  },
+  "business": {
+    "name": "Business",
+    "description": "Suitable for teams and companies.",
+    "price_monthly": 49.99,
+    "price_yearly": 449.99,
+    "features": [
+      "Everything in Pro",
+      "Team workspaces",
+      "Shared chats",
+      "API access",
+      "Admin dashboard",
+      "Dedicated support",
+      "Custom integrations"
+    ]
+  }
+}

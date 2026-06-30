@@ -1,0 +1,13 @@
+{
+  "contacts": [
+    {
+      "name": "Mama",
+      "phone": "+19876543210",
+      "priority": "high"
+    },
+    {
+      "name": "Areeb",
+      "phone": "+12345678901"
+    }
+  ]
+}

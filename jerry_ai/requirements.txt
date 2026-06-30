@@ -1,0 +1,5 @@
+psutil
+pyttsx3
+SpeechRecognition
+PyAudio
+sounddevice

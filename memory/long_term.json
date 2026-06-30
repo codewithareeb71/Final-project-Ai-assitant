@@ -1,0 +1,65 @@
+{
+  "identity": {
+    "creator": {
+      "value": "Senior Developer Sir Areeb from AreebDev",
+      "updated": "2026-06-03"
+    },
+    "name": {
+      "value": "Sir Areeb",
+      "updated": "2026-06-02"
+    }
+  },
+  "preferences": {
+    "assistant_name": {
+      "value": "Jerry",
+      "updated": "2026-06-02"
+    },
+    "language": {
+      "value": "Urdu",
+      "updated": "2026-06-02"
+    },
+    "language_output": {
+      "value": "Urdu",
+      "updated": "2026-06-03"
+    },
+    "use_correct_contact_names": {
+      "value": "Always use correct and exact contact names for messaging.",
+      "updated": "2026-06-03"
+    }
+  },
+  "projects": {
+    "planned_whatsapp_feature": {
+      "value": "Add image and video sending functionality to WhatsApp tool",
+      "updated": "2026-06-03"
+    }
+  },
+  "relationships": {
+    "bhai_name": {
+      "value": "Alshan Bhai",
+      "updated": "2026-06-03"
+    }
+  },
+  "wishes": {},
+  "notes": {
+    "schedule_june_2_2026": {
+      "value": "2 PM: nash, 2:30 PM: freshmint, 4 PM: work time, 7 PM: institute time",
+      "updated": "2026-06-02"
+    },
+    "weather_query": {
+      "value": "weather in Karachi",
+      "updated": "2026-06-02"
+    }
+  },
+  "creator": {
+    "name": {
+      "value": "Sir Areeb",
+      "updated": "2026-06-02"
+    }
+  },
+  "Preferences": {
+    "Assistant Name": {
+      "value": "Jarvis",
+      "updated": "2026-06-30"
+    }
+  }
+}

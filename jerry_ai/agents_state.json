@@ -1,0 +1,9 @@
+{
+  "WhatsApp Agent": {
+    "name": "WhatsApp Agent",
+    "status": "active",
+    "current_task": "idle",
+    "last_activity": "2026-06-30 08:01:29",
+    "tasks_completed": 0
+  }
+}

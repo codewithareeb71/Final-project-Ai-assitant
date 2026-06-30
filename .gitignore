@@ -1,0 +1,10 @@
+config/api_keys.json
+config/session.json
+.env
+__pycache__/
+*.pyc
+venv/
+build/
+dist/
+*.spec
+*.iss
